@@ -39,3 +39,41 @@ python test_environment.py    # should print "Environment OK"
 ---
 
 *Starter file for Lab 1 — lab-1-git-workflows | aispire-14005*
+
+# Hospital Admission Records Analysis
+
+## 1. Team Members
+- Naseem Migdadi
+- Ali Hassan
+- Sara Khalid
+
+## 2. Project Overview
+This project analyzes hospital admission records to identify trends in patient volume, seasonal patterns, and resource usage. The goal is to support healthcare decision-making by providing clear insights and visualizations.
+
+## 3. Data Sources
+The project uses hospital admission datasets.
+
+Data is not tracked in this repository. See the setup instructions below
+for how to obtain and place the data files before running any analysis.
+
+Expected location:
+data/raw/admissions.csv
+
+## 4. Setup Instructions
+
+```bash
+git clone <your-repo-url>
+cd <your-repo-name>
+python -m venv .venv
+
+# Mac / Linux
+source .venv/bin/activate
+
+# Windows Git Bash
+source .venv/Scripts/activate
+
+# Windows CMD
+.venv\Scripts\activate.bat
+
+# Windows PowerShell
+.venv\Scripts\Activate.ps1
